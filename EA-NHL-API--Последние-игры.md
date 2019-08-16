@@ -5,7 +5,7 @@
       "matchId": "3385948900016", //ID_игры
       "timestamp": 1565642060, //Время_игры
       "timeAgo": "22 hours ago",
-      "clubs": {
+      "clubs": { //Команды
         "295491": {
           "cNhlOnlineGameType": "5",
           "losses": "0",
