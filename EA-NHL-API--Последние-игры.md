@@ -10,19 +10,20 @@
           "cNhlOnlineGameType": "5",
           "losses": "0",
           "memberString": "6 \/ 6",
-          "ppg": "1",
-          "ppo": "2",
+          "ppg": "1", //Реализовано попыток в большинстве
+          "ppo": "2", //Попыток реализации большинства
           "result": "6",
-          "score": "2",
+          "score": "2",//Забито голов
           "scoreString": "2 - 3",
-          "teamSide": "1",
-          "toa": "268",
+          "teamSide": "1", //0 — гости, 1 — хозяева
+          "toa": "268", //Время в большинстве
           "winnerByDnf": "0",
           "winnerByGoalieDnf": "0",
-          "goals": 2,
+          "goalsAgainst": 3,//Пропущено голов
+          "goals": 2, //Забито голов
           "details": {
             "name": "HC VIRTUOSO",
-            "clubId": 295491,
+            "clubId": 295491, //ID клуба в EA NHL
             "regionId": 3,
             "teamId": 5128,
             "customKit": {
@@ -30,8 +31,7 @@
               "crestAssetId": 24,
               "useBaseAsset": 1
             }
-          },
-          "goalsAgainst": 3
+          }
         },
         "532775": {
           "cNhlOnlineGameType": "5",
