@@ -1,5 +1,5 @@
-# EA Sports API
+## EA Sports API
 
-## EA NHL
+### EA NHL
 
 * [Последние игры](Последние игры)
