@@ -61,10 +61,10 @@
           }
         }
       },
-      "players": {
+      "players": { //Игроки
         "532775": {
           "l77CY6Jxj5ghZP5kC7Hk4Q!!:QzkyxjtG5EPrGlgevxKgIg!!": {
-            "class": "2",
+            "class": "2", //Класс
             "glbrksavepct": "0.00",
             "glbrksaves": "0",
             "glbrkshots": "0",
@@ -81,9 +81,9 @@
             "glshots": "0",
             "player_dnf": "0",
             "playerLevel": "199",
-            "playername": "Hair1k",
+            "playername": "Hair1k", //Тэг
             "pNhlOnlineGameType": "5",
-            "position": "4",
+            "position": "4", //Позиция
             "posSorted": "5",
             "ratingDefense": "80.00",
             "ratingOffense": "95.00",
