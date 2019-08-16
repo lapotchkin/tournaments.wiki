@@ -36,3 +36,62 @@ teamSide
 1 — хозяева
 ```
 
+## Игрок
+```json
+{
+    "class": "2", //Класс
+    "glbrksavepct": "0.00",
+    "glbrksaves": "0",
+    "glbrkshots": "0",
+    "gldsaves": "0",
+    "glga": "0",
+    "glgaa": "0.00",
+    "glOverallMmr": "0.00",
+    "glpensavepct": "0.00",
+    "glpensaves": "0",
+    "glpenshots": "0",
+    "glpokechecks": "0",
+    "glsavepct": "0.00",
+    "glsaves": "0",
+    "glshots": "0",
+    "player_dnf": "0",
+    "playerLevel": "199",
+    "playername": "Hair1k", //Тэг
+    "pNhlOnlineGameType": "5",
+    "position": "4", //Позиция_в_игре
+    "posSorted": "5",
+    "ratingDefense": "80.00",
+    "ratingOffense": "95.00",
+    "ratingTeamplay": "70.00",
+    "skassists": "1",
+    "skbs": "0",
+    "skfol": "13",
+    "skfopct": "40.91",
+    "skfow": "9",
+    "skgiveaways": "20",
+    "skgoals": "2",
+    "skgwg": "1",
+    "skhits": "2",
+    "skOverallMmr": "794.47",
+    "skpim": "0",
+    "skplusmin": "0",
+    "skppg": "0",
+    "skshg": "0",
+    "skshotpct": "66.67",
+    "skshots": "3",
+    "sktakeaways": "2",
+    "teamSide": "0",
+    "toi": "64",
+    "toiseconds": "3829"
+}
+```
+
+position  
+```
+0 — вратарь  
+1 — защитник (ПЗ и ЛЗ)
+2 — ???
+3 — левый нападающий
+4 — центр
+5 — правый нападающий
+```
