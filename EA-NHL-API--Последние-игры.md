@@ -2,28 +2,28 @@
 {
   "raw": {
     "3385948900016": {
-      "matchId": "3385948900016", //ID игры
-      "timestamp": 1565642060, //Время игры
+      "matchId": "3385948900016", //ID_игры
+      "timestamp": 1565642060, //Время_игры
       "timeAgo": "22 hours ago",
       "clubs": {
         "295491": {
           "cNhlOnlineGameType": "5",
           "losses": "0",
-          "memberString": "6 \/ 6",
-          "ppg": "1", //Реализовано попыток в большинстве
+          "memberString": "6 \/ 6", //Формат_игры
+          "ppg": "1", //Реализовано_попыток_в_большинстве
           "ppo": "2", //Попыток реализации большинства
           "result": "6",
-          "score": "2", //Забито голов
+          "score": "2", //Забито_голов
           "scoreString": "2 - 3", //Счёт_матча
-          "teamSide": "1", //0 — гости, 1 — хозяева
-          "toa": "268", //Время в большинстве
+          "teamSide": "1", //0_—_гости,_1_—_хозяева
+          "toa": "268", //Время_в_большинстве
           "winnerByDnf": "0",
           "winnerByGoalieDnf": "0",
-          "goalsAgainst": 3,//Пропущено голов
-          "goals": 2, //Забито голов
+          "goalsAgainst": 3,//Пропущено_голов
+          "goals": 2, //Забито_голов
           "details": {
-            "name": "HC VIRTUOSO",
-            "clubId": 295491, //ID клуба в EA NHL
+            "name": "HC VIRTUOSO", //Название_команды
+            "clubId": 295491, //ID_клуба_в_EA_NHL
             "regionId": 3,
             "teamId": 5128,
             "customKit": {
