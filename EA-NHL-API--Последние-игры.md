@@ -59,17 +59,17 @@ teamSide
     "playername": "Hair1k", //Тэг
     "pNhlOnlineGameType": "5",
     "position": "4", //Позиция_в_игре
-    "posSorted": "5",
-    "ratingDefense": "80.00",
-    "ratingOffense": "95.00",
-    "ratingTeamplay": "70.00",
-    "skassists": "1",
+    "posSorted": "5", //Позиция_в_протоколе
+    "ratingDefense": "80.00", //Рейтинг_защиты
+    "ratingOffense": "95.00", //Рейтинг_нападения
+    "ratingTeamplay": "70.00", //Рейтинг_командной_игры
+    "skassists": "1", //Голевые_передачи
     "skbs": "0",
     "skfol": "13",
     "skfopct": "40.91",
     "skfow": "9",
     "skgiveaways": "20",
-    "skgoals": "2",
+    "skgoals": "2", //Заброшенные_шайбы
     "skgwg": "1",
     "skhits": "2",
     "skOverallMmr": "794.47",
