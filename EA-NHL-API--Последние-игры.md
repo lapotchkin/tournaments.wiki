@@ -55,7 +55,7 @@ teamSide
     "glsaves": "0",
     "glshots": "0",
     "player_dnf": "0",
-    "playerLevel": "199",
+    "playerLevel": "199", //Уровень_игрока
     "playername": "Hair1k", //Тэг
     "pNhlOnlineGameType": "5",
     "position": "4", //Позиция_в_игре
@@ -77,12 +77,12 @@ teamSide
     "skplusmin": "0",
     "skppg": "0",
     "skshg": "0",
-    "skshotpct": "66.67",
-    "skshots": "3",
+    "skshotpct": "66.67", //Процент_реализации_бросков
+    "skshots": "3", //Броски_в_створ_ворот
     "sktakeaways": "2",
     "teamSide": "0",
     "toi": "64",
-    "toiseconds": "3829"
+    "toiseconds": "3829" //Игровое_время_в_секундах
 }
 ```
 
