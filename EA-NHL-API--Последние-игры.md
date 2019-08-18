@@ -40,9 +40,9 @@ teamSide
 ```json
 {
     "class": "2", //Класс
-    "glbrksavepct": "0.00",
-    "glbrksaves": "0",
-    "glbrkshots": "0",
+    "glbrksavepct": "0.00", ////Процент_отбитых_бросков_1_на_1
+    "glbrksaves": "0", //Отбито_бросков_вратарём_1_на_1
+    "glbrkshots": "0", //Броски_по_воротам_вратаря_1_на_1
     "gldsaves": "0",
     "glga": "0",
     "glgaa": "0.00",
@@ -51,9 +51,9 @@ teamSide
     "glpensaves": "0",
     "glpenshots": "0",
     "glpokechecks": "0",
-    "glsavepct": "0.00",
-    "glsaves": "0",
-    "glshots": "0",
+    "glsavepct": "0.00", //Процент_отбитых_бросков
+    "glsaves": "0", //Отбито_бросков_вратарём
+    "glshots": "0", //Броски_по_воротам_вратаря
     "player_dnf": "0",
     "playerLevel": "199", //Уровень_игрока
     "playername": "Hair1k", //Тэг
