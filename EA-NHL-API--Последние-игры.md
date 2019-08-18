@@ -71,8 +71,8 @@ teamSide
     "skgiveaways": "20", //Потери_шайбы
     "skgoals": "2", //Заброшенные_шайбы
     "skgwg": "1", //Победный_гол
-    "skhits": "2",
-    "skOverallMmr": "794.47",
+    "skhits": "2", //Силовые_приёмы
+    "skOverallMmr": "794.47", //Сетевой_рейтинг
     "skpim": "0",
     "skplusmin": "0",
     "skppg": "0",
