@@ -47,9 +47,9 @@ teamSide
     "glga": "0",
     "glgaa": "0.00",
     "glOverallMmr": "0.00",
-    "glpensavepct": "0.00",
-    "glpensaves": "0",
-    "glpenshots": "0",
+    "glpensavepct": "0.00", //Процент_отбитых_буллитов
+    "glpensaves": "0", //Отбито_буллитов
+    "glpenshots": "0", //Буллиты
     "glpokechecks": "0",
     "glsavepct": "0.00", //Процент_отбитых_бросков
     "glsaves": "0", //Отбито_бросков_вратарём
